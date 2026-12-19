@@ -1,0 +1,5 @@
+.DS_Store
+.vscode/
+
+# Original slide decks, kept locally
+source/
